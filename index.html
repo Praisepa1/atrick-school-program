@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ATRICK | Premium Coding Education for Schools</title> 
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        outfit: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        indigo: {
+                            50: '#eef2ff',
+                            100: '#e0e7ff',
+                            600: '#4f46e5',
+                            900: '#312e81',
+                        },
+                        teal: {
+                            500: '#14b8a6',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+        .hero-pattern {
+            background-color: #f8fafc;
+            background-image: radial-gradient(#e0e7ff 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased selection:bg-indigo-100 selection:text-indigo-900">
+
+    <!-- Container for Navbar -->
+    <div id="navbar-container"></div>
+
+    <!-- Hero Section -->
+    <header class="relative overflow-hidden hero-pattern pt-16 pb-24 lg:pt-32 lg:pb-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-sm font-medium">
+                        <span class="relative flex h-2 w-2">
+                          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75"></span>
+                          <span class="relative inline-flex rounded-full h-2 w-2 bg-indigo-500"></span>
+                        </span>
+                        New Enrollment Open for 2026
+                    </div>
+                    <h1 class="text-5xl lg:text-7xl font-outfit font-extrabold text-gray-900 leading-tight">
+                        Future-Ready <br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-teal-500">
+                            Tech Skills
+                        </span> <br>
+                        for Students.
+                    </h1>
+                    <p class="text-xl text-gray-600 leading-relaxed max-w-lg">
+                        We don’t just teach students to use computers — we teach them to think, build, and solve problems. We partner with schools to deliver premium, practical coding education.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="contact.html" class="px-8 py-4 bg-indigo-600 text-white rounded-xl font-semibold shadow-lg shadow-indigo-200 hover:shadow-xl hover:bg-indigo-700 hover:-translate-y-1 transition-all text-center">
+                            Partner With Us
+                        </a>
+                        <a href="program.html" class="px-8 py-4 bg-white text-gray-700 border border-gray-200 rounded-xl font-semibold hover:border-gray-300 hover:bg-gray-50 transition-all text-center">
+                            View Curriculum
+                        </a>
+                    </div>
+                    
+                    <div class="pt-4 flex items-center gap-4 text-sm text-gray-500">
+                        <div class="flex -space-x-2">
+                            <div class="w-8 h-8 rounded-full bg-gray-200 border-2 border-white"></div>
+                            <div class="w-8 h-8 rounded-full bg-gray-300 border-2 border-white"></div>
+                            <div class="w-8 h-8 rounded-full bg-gray-400 border-2 border-white"></div>
+                        </div>
+                        <p>Trusted by parents & educators</p>
+                    </div>
+                </div>
+
+                <!-- Abstract Visual / Image Placeholder -->
+                <div class="relative">
+                    <div class="absolute -top-10 -right-10 w-72 h-72 bg-purple-300 rounded-full mix-blend-multiply filter blur-xl opacity-30 animate-blob"></div>
+                    <div class="absolute -bottom-10 -left-10 w-72 h-72 bg-indigo-300 rounded-full mix-blend-multiply filter blur-xl opacity-30 animate-blob animation-delay-2000"></div>
+                    <div class="relative rounded-2xl shadow-2xl overflow-hidden bg-gray-900 border border-gray-800 aspect-[4/3] group">
+                        <!-- Simulated Code Editor UI -->
+                        <div class="bg-gray-800 px-4 py-3 flex items-center gap-2">
+                            <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                            <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                            <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                        </div>
+                        <div class="p-6 font-mono text-sm text-gray-300">
+                            <p><span class="text-purple-400">const</span> <span class="text-blue-400">student</span> = {</p>
+                            <p class="pl-4">name: <span class="text-green-400">'Future Innovator'</span>,</p>
+                            <p class="pl-4">skills: [<span class="text-green-400">'Python'</span>, <span class="text-green-400">'Web Dev'</span>, <span class="text-green-400">'Robotics'</span>],</p>
+                            <p class="pl-4">status: <span class="text-yellow-400">Loading...</span></p>
+                            <p>}</p>
+                            <br>
+                            <p><span class="text-gray-500">// Start the journey today</span></p>
+                            <p><span class="text-blue-400">atrick</span>.<span class="text-yellow-300">empower</span>(student);</p>
+                        </div>
+                        
+                        <!-- Overlay Text -->
+                        <div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-gray-900 via-gray-900/80 to-transparent">
+                            <p class="text-white font-outfit font-bold text-lg">Introduction to Python</p>
+                            <p class="text-gray-400 text-sm">Module 1 • Available Online & In-Store</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Audience Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-outfit font-bold text-gray-900 mb-4">Who is this for?</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">We bridge the gap between theoretical school curriculums and practical industry skills.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- For Schools -->
+                <div class="group p-8 rounded-3xl bg-gray-50 border border-gray-100 hover:border-indigo-100 hover:bg-indigo-50/50 transition-all duration-300 hover:shadow-lg">
+                    <div class="w-14 h-14 bg-indigo-100 rounded-2xl flex items-center justify-center text-indigo-600 mb-6 group-hover:bg-indigo-600 group-hover:text-white transition-all">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold font-outfit text-gray-900 mb-3">For Secondary Schools</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Upgrade your school's ICT offering without the overhead. We provide structured curriculums, instructors, and project-based assessments that align with modern tech standards.
+                    </p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-3 text-gray-700">
+                            <svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Standardized Coding Curriculum
+                        </li>
+                        <li class="flex items-center gap-3 text-gray-700">
+                            <svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Weekend Programs for Students
+                        </li>
+                    </ul>
+                    <a href="contact.html?type=school" class="inline-flex items-center font-semibold text-indigo-600 hover:text-indigo-700">
+                        School Partnership Details <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                    </a>
+                </div>
+
+                <!-- For Parents -->
+                <div class="group p-8 rounded-3xl bg-gray-50 border border-gray-100 hover:border-teal-100 hover:bg-teal-50/50 transition-all duration-300 hover:shadow-lg">
+                    <div class="w-14 h-14 bg-teal-100 rounded-2xl flex items-center justify-center text-teal-600 mb-6 group-hover:bg-teal-500 group-hover:text-white transition-all">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold font-outfit text-gray-900 mb-3">For Parents</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Give your child a head start. Our flexible options allow them to learn from home on Saturdays or visit our physical hub for hands-on guidance.
+                    </p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-3 text-gray-700">
+                            <svg class="w-5 h-5 text-teal-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Live Online Classes (Saturday)
+                        </li>
+                        <li class="flex items-center gap-3 text-gray-700">
+                            <svg class="w-5 h-5 text-teal-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Physical Store Learning Option
+                        </li>
+                    </ul>
+                    <a href="contact.html?type=parent" class="inline-flex items-center font-semibold text-teal-600 hover:text-teal-700">
+                        Register Your Child <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Grid -->
+    <section class="py-20 bg-gray-900 text-white overflow-hidden relative">
+        <!-- Background decorative elements -->
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden opacity-20 pointer-events-none">
+            <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-indigo-600 blur-3xl"></div>
+            <div class="absolute -bottom-24 -left-24 w-96 h-96 rounded-full bg-teal-600 blur-3xl"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="p-6 bg-gray-800/50 backdrop-blur border border-gray-700 rounded-2xl">
+                    <h3 class="text-xl font-bold font-outfit mb-3 text-indigo-400">Structured Learning</h3>
+                    <p class="text-gray-400">We don't just teach syntax. We teach computational thinking and problem-solving through a carefully designed roadmap.</p>
+                </div>
+                <div class="p-6 bg-gray-800/50 backdrop-blur border border-gray-700 rounded-2xl">
+                    <h3 class="text-xl font-bold font-outfit mb-3 text-teal-400">Project Based</h3>
+                    <p class="text-gray-400">Students build real things. Websites, simple games, and calculators—tangible results they can show off.</p>
+                </div>
+                <div class="p-6 bg-gray-800/50 backdrop-blur border border-gray-700 rounded-2xl">
+                    <h3 class="text-xl font-bold font-outfit mb-3 text-purple-400">Hybrid Flexibility</h3>
+                    <p class="text-gray-400">Life is busy. Choose between our interactive online classes or structured in-person sessions at our hub.</p>
+                </div>
+            </div>
+        </div>
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-outfit font-bold text-gray-900 mb-4">Flexible Pricing Tiers</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">This pricing works for schools, parents, and premium clients.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 1. BASIC PLAN -->
+                <div class="bg-white rounded-3xl p-8 border border-gray-100 hover:shadow-xl transition-all border-t-4 border-t-green-500">
+                    <div class="mb-6">
+                        <span class="px-3 py-1 bg-green-50 text-green-700 rounded-full text-xs font-bold uppercase tracking-wider">Basic Plan</span>
+                        <h3 class="text-3xl font-bold font-outfit text-gray-900 mt-4">₦5,000<span class="text-sm font-normal text-gray-500"> / Month</span></h3>
+                        <p class="text-gray-500 mt-2">👶 Entry-level students</p>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center gap-3 text-sm text-gray-600">
+                            <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Once a week (Saturday)
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-600">
+                            <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Online only
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-600">
+                            <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            One skill track
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-600">
+                            <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Group class
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-400 line-through">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                            No certificates
+                        </li>
+                    </ul>
+                    <a href="contact.html?plan=Basic%20Plan" class="block w-full text-center py-3 bg-green-500 text-white rounded-xl font-bold hover:bg-green-600 transition-colors">Get Started</a>
+                </div>
+
+                <!-- 2. STANDARD PLAN -->
+                <div class="bg-white rounded-3xl p-8 border border-gray-100 hover:shadow-xl transition-all border-t-4 border-t-blue-500 shadow-lg scale-105 relative z-10">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 px-4 py-1 bg-blue-500 text-white text-xs font-bold rounded-full">POPULAR</div>
+                    <div class="mb-6">
+                        <span class="px-3 py-1 bg-blue-50 text-blue-700 rounded-full text-xs font-bold uppercase tracking-wider">Standard Plan</span>
+                        <h3 class="text-3xl font-bold font-outfit text-gray-900 mt-4">₦15,000<span class="text-sm font-normal text-gray-500"> / Month</span></h3>
+                        <p class="text-gray-500 mt-2">🎓 Serious learners</p>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center gap-3 text-sm text-gray-600">
+                            <svg class="w-5 h-5 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Once a week
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-600">
+                            <svg class="w-5 h-5 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Online + Physical option
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-600">
+                            <svg class="w-5 h-5 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Assignments + projects
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-600">
+                            <svg class="w-5 h-5 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Certificate per year
+                        </li>
+                    </ul>
+                    <a href="contact.html?plan=Standard%20Plan" class="block w-full text-center py-3 bg-blue-600 text-white rounded-xl font-bold hover:bg-blue-700 transition-colors">Select Plan</a>
+                </div>
+
+                <!-- 3. ADVANCED PLAN -->
+                <div class="bg-white rounded-3xl p-8 border border-gray-100 hover:shadow-xl transition-all border-t-4 border-t-purple-500">
+                    <div class="mb-6">
+                        <span class="px-3 py-1 bg-purple-50 text-purple-700 rounded-full text-xs font-bold uppercase tracking-wider">Advanced Plan</span>
+                        <h3 class="text-3xl font-bold font-outfit text-gray-900 mt-4">₦40,000<span class="text-sm font-normal text-gray-500"> / Month</span></h3>
+                        <p class="text-gray-500 mt-2">🚀 High-performing students</p>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center gap-3 text-sm text-gray-600">
+                            <svg class="w-5 h-5 text-purple-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Two skill tracks
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-600">
+                            <svg class="w-5 h-5 text-purple-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Online + Physical access
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-600">
+                            <svg class="w-5 h-5 text-purple-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Mentorship & reviews
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-600">
+                            <svg class="w-5 h-5 text-purple-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Project portfolio
+                        </li>
+                    </ul>
+                    <a href="contact.html?plan=Advanced%20Plan" class="block w-full text-center py-3 bg-purple-600 text-white rounded-xl font-bold hover:bg-purple-700 transition-colors">Go Advanced</a>
+                </div>
+
+                <!-- 4. SCHOOL PARTNERSHIP -->
+                <div class="bg-white rounded-3xl p-8 border border-gray-100 hover:shadow-xl transition-all border-t-4 border-t-orange-500">
+                    <div class="mb-6">
+                        <span class="px-3 py-1 bg-orange-50 text-orange-700 rounded-full text-xs font-bold uppercase tracking-wider">School Partnership</span>
+                        <h3 class="text-2xl font-bold font-outfit text-gray-900 mt-4 leading-tight">₦250k – ₦600k<span class="text-sm font-normal text-gray-500"> / Term</span></h3>
+                        <p class="text-gray-500 mt-2">🏫 Secondary schools</p>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center gap-3 text-sm text-gray-600">
+                            <svg class="w-5 h-5 text-orange-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Custom curriculum
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-600">
+                            <svg class="w-5 h-5 text-orange-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            School-branded classes
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-600">
+                            <svg class="w-5 h-5 text-orange-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Reports & assessments
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-600">
+                            <svg class="w-5 h-5 text-orange-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Teacher collaboration
+                        </li>
+                    </ul>
+                    <a href="contact.html?plan=School%20Partnership" class="block w-full text-center py-3 bg-orange-500 text-white rounded-xl font-bold hover:bg-orange-600 transition-colors">Inquire Now</a>
+                </div>
+
+                <!-- 5. INTENSIVE CAREER -->
+                <div class="bg-white rounded-3xl p-8 border border-gray-100 hover:shadow-xl transition-all border-t-4 border-t-red-500">
+                    <div class="mb-6">
+                        <span class="px-3 py-1 bg-red-50 text-red-700 rounded-full text-xs font-bold uppercase tracking-wider">Career Track</span>
+                        <h3 class="text-2xl font-bold font-outfit text-gray-900 mt-4 leading-tight">₦300k – ₦600k<span class="text-sm font-normal text-gray-500"> / Year</span></h3>
+                        <p class="text-gray-500 mt-2">🎯 Senior secondary students</p>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center gap-3 text-sm text-gray-600">
+                            <svg class="w-5 h-5 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Small group focus
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-600">
+                            <svg class="w-5 h-5 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Multiple skill tracks
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-600">
+                            <svg class="w-5 h-5 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Real-world projects
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-600">
+                            <svg class="w-5 h-5 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Career guidance
+                        </li>
+                    </ul>
+                    <a href="contact.html?plan=Intensive%20Career%20Track" class="block w-full text-center py-3 bg-red-600 text-white rounded-xl font-bold hover:bg-red-700 transition-colors">Start Career</a>
+                </div>
+
+                <!-- 6. PRIVATE ELITE -->
+                <div class="bg-gray-900 rounded-3xl p-8 border border-gray-800 hover:shadow-2xl transition-all border-t-4 border-t-white group">
+                    <div class="mb-6">
+                        <span class="px-3 py-1 bg-gray-800 text-gray-300 rounded-full text-xs font-bold uppercase tracking-wider">Elite Plan</span>
+                        <h3 class="text-3xl font-bold font-outfit text-white mt-4">₦1,500,000</h3>
+                        <p class="text-gray-400 mt-2">💼 HNW Parents / Executives</p>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center gap-3 text-sm text-gray-300">
+                            <svg class="w-5 h-5 text-yellow-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Fully customized
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-300">
+                            <svg class="w-5 h-5 text-yellow-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Home or Hub-based
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-300">
+                            <svg class="w-5 h-5 text-yellow-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Mentorship + Projects
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-300">
+                            <svg class="w-5 h-5 text-yellow-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Long-term guidance
+                        </li>
+                    </ul>
+                    <a href="contact.html?plan=Private%201-on-1%20Elite" class="block w-full text-center py-3 bg-white text-gray-900 rounded-xl font-bold group-hover:bg-yellow-400 group-hover:text-gray-900 transition-colors">Request Access</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-outfit font-bold text-gray-900 mb-6">Ready to start the journey?</h2>
+            <p class="text-xl text-gray-600 mb-10">Whether you are a school looking to upgrade your curriculum or a parent seeking extracurriculars, we have a spot for you.</p>
+            <a href="contact.html" class="inline-block px-10 py-5 bg-indigo-600 text-white rounded-xl font-bold text-lg shadow-xl hover:bg-indigo-700 hover:-translate-y-1 transition-all">
+                Get in Touch
+            </a>
+        </div>
+    </section>
+
+    <!-- Container for Footer -->
+    <div id="footer-container"></div>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
