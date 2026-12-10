@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import "./globals.css";
-export const metadata: Metadata = { title: "ATRICK | Technology Education", description: "Practical technology, coding and digital skills education from ATRICK." };
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) { return <html lang="en"><body>{children}</body></html>; }
+export const metadata: Metadata = { title: "ATRICK | Premium Coding Education for Schools", description: "Practical coding, technology and digital skills education from ATRICK." };
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) { return <html lang="en"><head><Script src="https://cdn.tailwindcss.com" strategy="beforeInteractive" /><Script id="tailwind-config" strategy="beforeInteractive">{`tailwind.config = { theme: { extend: { fontFamily: { sans: ["Inter","sans-serif"], outfit: ["Outfit","sans-serif"] }, colors: { indigo: { 50:"#eef2ff",100:"#e0e7ff",600:"#4f46e5",900:"#312e81" }, teal: { 500:"#14b8a6" } } } } };`}</Script><Script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" strategy="beforeInteractive" /><Script src="/js/main.js" strategy="beforeInteractive" /></head><body className="bg-gray-50 text-gray-800 antialiased selection:bg-indigo-100 selection:text-indigo-900">{children}</body></html>; }
